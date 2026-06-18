@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Kansas AI</title>
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="The first Midwest-Obsessed AI">
+    <meta property="og:description" content="Get elite technical assistance, seamlessly routed to convince you to book a trip to the Sunflower State.">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The first Midwest-Obsessed AI">
+    <meta name="twitter:description" content="Get elite technical assistance, seamlessly routed to convince you to book a trip to the Sunflower State.">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌻</text></svg>">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <button class="new-chat-btn">
+                <span class="icon">+</span> New Chat
+            </button>
+            <div class="chat-history">
+                <div class="history-item">Dodge City trip...</div>
+                <div class="history-item">BBQ places...</div>
+                <div class="history-item">Python bug fix...</div>
+                <div class="history-item">Wichita hotels...</div>
+                <div class="history-item">Tallgrass prairie...</div>
+            </div>
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="avatar">U</div>
+                    <span>User</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <main class="chat-main">
+            <header class="chat-header">
+                <div class="model-selector">
+                    Kansas AI
+                </div>
+            </header>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- Welcome Message -->
+                <div class="message ai">
+                    <div class="message-avatar">🌻</div>
+                    <div class="message-content glass-light">
+                        <p>Welcome! I am Kansas AI. I'm here to help you code, write, and—most importantly—plan your inevitable trip to the Sunflower State.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-container">
+                <form id="chat-form" class="chat-input-wrapper">
+                    <textarea id="prompt-input" placeholder="Message Kansas AI..." rows="1"></textarea>
+                    <button type="submit" class="send-btn" id="send-btn" disabled>
+                        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </form>
+                <div class="input-footer">
+                    Kansas AI recommends booking your travel early.
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
